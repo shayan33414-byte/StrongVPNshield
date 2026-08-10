@@ -1,7 +1,7 @@
 ---
 title: "Troubleshooting Strong VPN Shield Connection Issues"
 sidebarTitle: "Troubleshooting"
-description: "Step-by-step fixes for the most common Strong VPN Shield issues — connection failures, speed drops, app crashes, Kill Switch blocks, and notification problems."
+description: "Step-by-step fixes for common Strong VPN Shield problems — connection failures, slow speeds, app crashes, Kill Switch blocks, and missing notifications."
 ---
 
 Most Strong VPN Shield issues can be resolved in under a minute. This guide walks you through the most common problems users encounter and the fastest way to fix each one. Work through the steps in order — each step is designed to rule out the most likely cause before moving on to something more involved.
@@ -35,8 +35,12 @@ Most Strong VPN Shield issues can be resolved in under a minute. This guide walk
     If the VPN connects but keeps dropping, follow these steps:
 
     <Steps>
-      <Step title="Enable Kill Switch">
-        Go to **Settings → Kill Switch** and make sure it is turned on. The Kill Switch blocks all traffic during a reconnect, preventing your device from silently falling back to an unprotected connection and masking the problem.
+      <Step title="Enable Kill Switch (Demo)">
+        Go to **Settings → Kill Switch (Demo)** and make sure it is turned on. The Kill Switch blocks all traffic during a reconnect, preventing your device from silently falling back to an unprotected connection and masking the problem.
+
+        <Note>
+          Kill Switch is currently labeled **(Demo)** in the app — you'll find the toggle under **Settings → Kill Switch (Demo)**.
+        </Note>
       </Step>
       <Step title="Check your Wi-Fi signal strength">
         A weak or unstable Wi-Fi signal is a common cause of VPN drops. Move closer to your router or switch to a wired connection if possible. You can also switch from Wi-Fi to mobile data temporarily to test whether the base connection is the issue.
@@ -104,15 +108,15 @@ Most Strong VPN Shield issues can be resolved in under a minute. This guide walk
     </Steps>
   </Accordion>
 
-  <Accordion title="Kill Switch is blocking my internet">
+  <Accordion title="Kill Switch (Demo) is blocking my internet">
     If your internet is blocked and you cannot reach any websites or apps:
 
     <Steps>
       <Step title="Reconnect the VPN">
-        Open Strong VPN Shield and tap **Connect**. The Kill Switch is working as intended — it blocks traffic when the VPN is not active. Once the VPN reconnects, your internet access will be restored automatically.
+        Open Strong VPN Shield and tap **Connect**. The Kill Switch (Demo) is working as intended — it blocks traffic when the VPN is not active. Once the VPN reconnects, your internet access will be restored automatically.
       </Step>
-      <Step title="Toggle Kill Switch off, then on">
-        If reconnecting does not restore access, go to **Settings → Kill Switch**, turn it off, wait five seconds, then turn it back on. This resets the Kill Switch ruleset without disabling your protection permanently.
+      <Step title="Toggle Kill Switch (Demo) off, then on">
+        If reconnecting does not restore access, go to **Settings → Kill Switch (Demo)**, turn it off, wait five seconds, then turn it back on. This resets the Kill Switch ruleset without disabling your protection permanently.
       </Step>
       <Step title="Restart the app">
         Force-close Strong VPN Shield and reopen it. Reconnect the VPN and verify your internet access returns.
@@ -139,5 +143,5 @@ Most Strong VPN Shield issues can be resolved in under a minute. This guide walk
 </AccordionGroup>
 
 <Note>
-  If you have worked through all the steps above and the problem persists, try uninstalling and reinstalling Strong VPN Shield. A clean install resolves configuration issues that can accumulate over time. After reinstalling, log back in and reconnect — your account settings are stored securely in the cloud.
+  If you have worked through all the steps above and the problem persists, try uninstalling and reinstalling Strong VPN Shield. A clean install resolves configuration issues that can accumulate over time. After reinstalling, open the app and reconnect to your preferred server.
 </Note>
