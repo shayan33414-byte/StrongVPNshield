@@ -1,0 +1,143 @@
+---
+title: "Troubleshooting Strong VPN Shield Connection Issues"
+sidebarTitle: "Troubleshooting"
+description: "Step-by-step fixes for the most common Strong VPN Shield issues — connection failures, speed drops, app crashes, Kill Switch blocks, and notification problems."
+---
+
+Most Strong VPN Shield issues can be resolved in under a minute. This guide walks you through the most common problems users encounter and the fastest way to fix each one. Work through the steps in order — each step is designed to rule out the most likely cause before moving on to something more involved.
+
+<Tip>
+  **Try switching servers first.** Switching to a different server location resolves the majority of connection and speed issues instantly, without any other troubleshooting steps. Tap the server name on the main screen and select a different location before trying anything else.
+</Tip>
+
+<AccordionGroup>
+
+  <Accordion title="Can't connect to the VPN">
+    If Strong VPN Shield won't establish a connection, work through these steps:
+
+    <Steps>
+      <Step title="Check your internet connection">
+        The VPN needs an active internet connection to work. Open a browser or another app to confirm your device can reach the internet. If you have no internet access, fix your base connection first — connect to a Wi-Fi network or check that mobile data is enabled.
+      </Step>
+      <Step title="Restart the app">
+        Force-close Strong VPN Shield completely and reopen it. On most devices you can do this from the app switcher. A fresh start clears any temporary state that may be blocking the connection.
+      </Step>
+      <Step title="Try a different server">
+        The server you selected may be temporarily overloaded or under maintenance. Tap the server name on the main screen and choose a different location — for example, switch from **United Kingdom** to **Germany** or try the **United States** server.
+      </Step>
+      <Step title="Check for app updates">
+        Outdated app versions can have connectivity bugs that are fixed in newer releases. Open your device's app store, search for Strong VPN Shield, and install any available update, then try connecting again.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="Connection drops frequently">
+    If the VPN connects but keeps dropping, follow these steps:
+
+    <Steps>
+      <Step title="Enable Kill Switch">
+        Go to **Settings → Kill Switch** and make sure it is turned on. The Kill Switch blocks all traffic during a reconnect, preventing your device from silently falling back to an unprotected connection and masking the problem.
+      </Step>
+      <Step title="Check your Wi-Fi signal strength">
+        A weak or unstable Wi-Fi signal is a common cause of VPN drops. Move closer to your router or switch to a wired connection if possible. You can also switch from Wi-Fi to mobile data temporarily to test whether the base connection is the issue.
+      </Step>
+      <Step title="Switch to a different server">
+        Frequent drops can indicate an overloaded or unstable server. Try connecting to another server location, ideally one geographically close to you for the most stable route.
+      </Step>
+      <Step title="Disable battery optimization for the app">
+        Some devices aggressively shut down background apps to save power, which can interrupt the VPN tunnel. In your device's battery settings, exclude Strong VPN Shield from battery optimization or power-saving restrictions.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="Slow speeds while connected">
+    If the VPN is connected but your speeds feel sluggish:
+
+    <Steps>
+      <Step title="Switch to the nearest server">
+        Distance is the biggest factor in VPN speed. Routing your traffic through a server on the other side of the world adds latency. Connect to the server closest to your physical location — for example, if you are in the US, use the **United States** server.
+      </Step>
+      <Step title="Run a Speed Test">
+        Use the in-app Speed Test to get your current baseline: **Settings → Speed Test**. Strong VPN Shield is optimized to deliver up to **425 Mbps download / 210 Mbps upload / 28 ms ping** on a capable network. If your results are far below your normal internet speed, switch servers and re-test.
+      </Step>
+      <Step title="Check base internet speed without the VPN">
+        Disconnect the VPN temporarily and run a speed test to confirm your ISP connection is healthy. If speeds are slow without the VPN too, the issue is with your internet provider, not the app.
+      </Step>
+      <Step title="Avoid peak server times">
+        Server load varies throughout the day. If a particular server is slow at a given time, try a different location or retry during off-peak hours.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="Speed test shows 0 or fails to run">
+    If the in-app Speed Test returns 0 Mbps or shows an error:
+
+    <Steps>
+      <Step title="Confirm the VPN is connected">
+        The Speed Test routes through the VPN tunnel. Make sure you see the **🟢 Connected** indicator on the main screen before running the test.
+      </Step>
+      <Step title="Check network access">
+        If you are on a corporate or school network, the network firewall may be blocking the Speed Test's measurement traffic. Try on a home Wi-Fi network or mobile data instead.
+      </Step>
+      <Step title="Switch servers and retry">
+        Switch to a different server location, wait for the connection to establish, and then run the Speed Test again.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="App won't open or keeps crashing">
+    If Strong VPN Shield won't launch or closes immediately after opening:
+
+    <Steps>
+      <Step title="Force close and reopen">
+        Open your device's app switcher, swipe away Strong VPN Shield, then relaunch it from your home screen or app drawer. This clears any hung process.
+      </Step>
+      <Step title="Check for updates">
+        Visit your device's app store and install the latest version of Strong VPN Shield. Crashes are often fixed in point releases.
+      </Step>
+      <Step title="Restart your device">
+        A full device restart clears system memory and resolves many app launch issues. After restarting, try opening the app again.
+      </Step>
+      <Step title="Free up storage space">
+        Apps can crash when device storage is critically low. Check that your device has at least a few hundred megabytes of free space available.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="Kill Switch is blocking my internet">
+    If your internet is blocked and you cannot reach any websites or apps:
+
+    <Steps>
+      <Step title="Reconnect the VPN">
+        Open Strong VPN Shield and tap **Connect**. The Kill Switch is working as intended — it blocks traffic when the VPN is not active. Once the VPN reconnects, your internet access will be restored automatically.
+      </Step>
+      <Step title="Toggle Kill Switch off, then on">
+        If reconnecting does not restore access, go to **Settings → Kill Switch**, turn it off, wait five seconds, then turn it back on. This resets the Kill Switch ruleset without disabling your protection permanently.
+      </Step>
+      <Step title="Restart the app">
+        Force-close Strong VPN Shield and reopen it. Reconnect the VPN and verify your internet access returns.
+      </Step>
+    </Steps>
+  </Accordion>
+
+  <Accordion title="Notifications not appearing">
+    If you are not receiving connection status alerts or disconnect warnings:
+
+    <Steps>
+      <Step title="Check system notification permissions">
+        Go to your device's **Settings → Apps → Strong VPN Shield → Notifications** and confirm that notifications are enabled. On some devices, notification permission must be granted manually after installation.
+      </Step>
+      <Step title="Check in-app notification settings">
+        Open Strong VPN Shield, go to **Settings → Notifications**, and make sure connection alerts are turned on.
+      </Step>
+      <Step title="Check Do Not Disturb mode">
+        If your device is in Do Not Disturb or Focus mode, notifications from all apps — including Strong VPN Shield — may be silenced. Adjust your DND settings to allow alerts from the app.
+      </Step>
+    </Steps>
+  </Accordion>
+
+</AccordionGroup>
+
+<Note>
+  If you have worked through all the steps above and the problem persists, try uninstalling and reinstalling Strong VPN Shield. A clean install resolves configuration issues that can accumulate over time. After reinstalling, log back in and reconnect — your account settings are stored securely in the cloud.
+</Note>

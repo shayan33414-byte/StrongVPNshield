@@ -1,0 +1,71 @@
+{
+  "projectType": "saas",
+  "projectName": "Strong VPN Shield",
+  "projectDescription": "Strong VPN Shield is a consumer VPN service that provides encrypted, private internet access with server selection across multiple countries.",
+  "theme": "almond",
+  "primaryColor": "#1565C0",
+  "lightColor": "#42A5F5",
+  "darkColor": "#0D47A1",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "how-it-works"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/server-locations",
+              "features/encryption",
+              "features/kill-switch",
+              "features/speed-test"
+            ]
+          },
+          {
+            "group": "Settings",
+            "pages": [
+              "settings/auto-connect",
+              "settings/notifications",
+              "settings/appearance"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/privacy-policy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "One-tap VPN connect and disconnect",
+    "Server selection across 8+ countries (US, Canada, UK, Japan, Australia, Germany, France, Brazil)",
+    "AES-256 encryption",
+    "Kill Switch to block traffic when VPN drops",
+    "Auto Connect on startup",
+    "Built-in speed test (download, upload, ping)",
+    "Dark mode support",
+    "Low-latency connections (~28 ms ping)"
+  ],
+  "publicApiSurface": [
+    "Connect to VPN",
+    "Disconnect from VPN",
+    "Select server location",
+    "Run speed test",
+    "Toggle Auto Connect",
+    "Toggle Kill Switch",
+    "Toggle Dark Mode",
+    "Toggle Notifications"
+  ]
+}
