@@ -1,62 +1,55 @@
 ---
-title: "Strong VPN Shield: Private, Encrypted Internet Access"
+title: "Strong VPN Shield interactive prototype"
 sidebarTitle: "Home"
-description: "Strong VPN Shield protects your online privacy with AES-256 encryption, one-tap connect, and servers across 8+ countries worldwide."
+description: "Explore the Strong VPN Shield interface concept and learn which features are simulated or planned."
 ---
 
-Strong VPN Shield gives you a fast, secure connection to the internet — with just one tap. Whether you're on public Wi-Fi or a restricted network, Strong VPN Shield encrypts your traffic and routes it through our global server network so your browsing stays private.
+Strong VPN Shield is an interactive front-end prototype for exploring a possible
+VPN app experience. You can try connection controls, select a sample location,
+change local preferences, and generate sample speed results.
+
+<Warning>
+  This prototype is not a VPN. It does not encrypt traffic, hide your IP
+  address, contact VPN servers, block network access, or measure your
+  connection.
+</Warning>
 
 <CardGroup cols={2}>
-  <Card title="Quick Start" icon="rocket" href="/quickstart">
-    Connect to the VPN in under a minute — no setup required.
+  <Card
+    title="Try the prototype"
+    icon="display"
+    href="https://github.com/shayan33414-byte/Strong-VPN-shield"
+  >
+    View the source and run the static demo locally.
   </Card>
-  <Card title="How It Works" icon="shield" href="/how-it-works">
-    Learn how Strong VPN Shield protects your connection.
+  <Card title="Understand the scope" icon="circle-info" href="/how-it-works">
+    See what the prototype does and what production software would require.
   </Card>
-  <Card title="Server Locations" icon="globe" href="/features/server-locations">
-    Browse our network of servers across 8+ countries.
+  <Card title="Explore demo controls" icon="sliders" href="/quickstart">
+    Walk through the current interactive screens.
   </Card>
-  <Card title="FAQ & Troubleshooting" icon="circle-question" href="/help/faq">
-    Find answers to common questions and fix issues fast.
-  </Card>
-</CardGroup>
-
-## Get started in seconds
-
-<Steps>
-  <Step title="Open Strong VPN Shield">
-    Launch the app on your device. You'll see the main dashboard with your current connection status.
-  </Step>
-  <Step title="Choose a server (optional)">
-    Tap **Select Server** to pick a country, or let Strong VPN Shield automatically connect you to the fastest available server.
-  </Step>
-  <Step title="Tap Connect">
-    Press the **Connect** button. Your status will change to 🟢 **Connected** and your traffic is now encrypted.
-  </Step>
-  <Step title="Browse securely">
-    All internet traffic from your device is now routed through the VPN. Tap **Disconnect** any time to resume your normal connection.
-  </Step>
-</Steps>
-
-## What's included
-
-<CardGroup cols={3}>
-  <Card title="AES-256 Encryption" icon="lock">
-    Military-grade encryption keeps your data safe on any network.
-  </Card>
-  <Card title="Kill Switch" icon="power-off">
-    Automatically blocks internet if the VPN drops — no accidental leaks.
-  </Card>
-  <Card title="Speed Test" icon="gauge-high">
-    Built-in speed test shows download, upload, and ping at a glance.
-  </Card>
-  <Card title="Auto Connect" icon="bolt">
-    Automatically connects to the VPN every time you open the app.
-  </Card>
-  <Card title="Global Servers" icon="earth-americas">
-    Servers in the US, Canada, UK, Japan, Australia, Germany, France, and Brazil.
-  </Card>
-  <Card title="Dark Mode" icon="moon">
-    Easy on the eyes — switch between light and dark themes in Settings.
+  <Card
+    title="Read feature status"
+    icon="list-check"
+    href="/features/encryption"
+  >
+    Separate interface concepts from implemented security features.
   </Card>
 </CardGroup>
+
+## Current status
+
+| Area                      | Status                   |
+| ------------------------- | ------------------------ |
+| Static web interface      | Implemented              |
+| Location selection        | Simulated in the browser |
+| Connection status         | Simulated in the browser |
+| Speed results             | Random sample values     |
+| VPN tunnel and encryption | Not implemented          |
+| Server infrastructure     | Not implemented          |
+| Network kill switch       | Not implemented          |
+
+## Purpose
+
+The project is suitable for interface demonstrations, design feedback, and early
+product planning. Do not use it as security or privacy software.

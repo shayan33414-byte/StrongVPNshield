@@ -1,31 +1,21 @@
 ---
-title: "AES-256 Encryption: Keep Your Internet Traffic Safe"
+title: "Encryption concept status"
 sidebarTitle: "Encryption"
-description: "Strong VPN Shield encrypts all traffic with AES-256 — always on, zero configuration needed, protecting you the moment you connect."
+description: "The prototype displays a protection concept but does not encrypt network traffic."
 ---
 
-Every time you connect with Strong VPN Shield, your internet traffic is wrapped in a layer of military-grade encryption that makes it virtually impossible for anyone to read or intercept — whether you're on your home network or a crowded coffee shop hotspot.
+Encryption is **not implemented** in the current Strong VPN Shield prototype.
 
-## What AES-256 Encryption Is
+The interface intentionally reports protection as **Simulation only**. Starting
+the demo changes visual state, but your traffic continues to use its normal route.
 
-AES-256 (Advanced Encryption Standard with a 256-bit key) is a method of scrambling data so that only the intended recipient — in this case, the VPN server — can unscramble it. Think of it as sealing your internet traffic inside a lock that has more possible combinations than there are atoms in the observable universe. Even with today's most powerful computers, breaking AES-256 encryption by brute force is computationally infeasible.
+## What future implementation requires
 
-You don't need to understand the math. What matters is this: **your data is unreadable to anyone trying to intercept it.**
+A production implementation would need to select a well-established VPN protocol,
+use reviewed cryptographic libraries, manage keys securely, and undergo security
+testing. A label such as “AES-256” is not enough to establish that a VPN is secure.
 
-## Why It Matters for You
-
-- **Public Wi-Fi protection.** Open networks at airports, hotels, and cafés are a favourite target for eavesdroppers. AES-256 encryption means that even if someone intercepts your traffic, they see only meaningless noise.
-- **ISP privacy.** Without a VPN, your Internet Service Provider can see every site you visit. With Strong VPN Shield active, your ISP sees only an encrypted stream — nothing more.
-- **Data confidentiality.** Passwords, messages, financial details, and personal files all travel through the encrypted tunnel, keeping them safe from snooping third parties.
-
-<Info>
-  AES-256 is the same encryption standard used by banks, healthcare providers, and government agencies to protect classified and sensitive data. It has never been cracked in real-world use.
-</Info>
-
-## Always-On Protection
-
-Strong VPN Shield applies AES-256 encryption automatically the moment you connect. There's nothing to configure and no extra steps required — protection starts immediately and stays active for your entire session.
-
-<Note>
-  Encryption is always on while the VPN is connected. There is no toggle to disable it, and you never need to enable it manually. If you see the green "Connected" indicator, your traffic is encrypted.
-</Note>
+<Warning>
+  Do not rely on this prototype for confidentiality, public Wi-Fi protection, IP
+  masking, or any other security purpose.
+</Warning>

@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "name": "Strong VPN Shield",
+  "name": "Strong VPN Shield Prototype",
   "theme": "almond",
   "colors": {
     "primary": "#1565C0",
@@ -15,11 +15,7 @@
         "groups": [
           {
             "group": "Get Started",
-            "pages": [
-              "introduction",
-              "quickstart",
-              "how-it-works"
-            ]
+            "pages": ["introduction", "quickstart", "how-it-works"]
           },
           {
             "group": "Features",
@@ -40,11 +36,7 @@
           },
           {
             "group": "Help",
-            "pages": [
-              "help/faq",
-              "help/troubleshooting",
-              "help/privacy-policy"
-            ]
+            "pages": ["help/faq", "help/troubleshooting", "help/privacy-policy"]
           }
         ]
       }
