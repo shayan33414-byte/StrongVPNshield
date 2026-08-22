@@ -1,66 +1,34 @@
 ---
-title: "Get Started with Strong VPN Shield in Under Two Minutes"
-sidebarTitle: "Quick Start"
-description: "Install Strong VPN Shield, select from 8 server countries, and start your first AES-256 encrypted VPN connection in under a minute."
+title: "Run the interactive demo"
+sidebarTitle: "Quick start"
+description: "Run the Strong VPN Shield static prototype and explore its simulated controls."
 ---
 
-Strong VPN Shield gets you from unprotected to fully encrypted in just a few taps. Follow the steps below to make your first secure connection and start browsing with confidence.
+The demo is a static website with no build step or runtime dependencies.
 
 <Steps>
-  <Step title="Open the app">
-    Launch Strong VPN Shield on your device. You'll land on the main dashboard, where the status indicator shows 🔴 **Disconnected** — meaning your traffic is not yet protected.
+  <Step title="Get the demo source">
+    Download or clone the
+    [Strong-VPN-shield repository](https://github.com/shayan33414-byte/Strong-VPN-shield).
   </Step>
+  <Step title="Start a local web server">
+    From the repository root, run:
 
-  <Step title="Select a server (optional)">
-    By default, Strong VPN Shield connects you to the best available server automatically. If you'd prefer a specific location, tap **Select Server** to browse all 8 available countries:
+    ```bash
+    python3 -m http.server 8000
+    ```
 
-    - 🇺🇸 United States
-    - 🇨🇦 Canada
-    - 🇬🇧 United Kingdom
-    - 🇯🇵 Japan
-    - 🇦🇺 Australia
-    - 🇩🇪 Germany
-    - 🇫🇷 France
-    - 🇧🇷 Brazil
-
-    Tap any country to select it as your connection destination.
   </Step>
-
-  <Step title="Tap Connect">
-    Tap the **Connect** button in the center of the dashboard. Within seconds, the status changes to 🟢 **Connected** and your connection details appear:
-
-    | Detail | Value |
-    |---|---|
-    | Server | United States |
-    | Encryption | AES-256 |
-    | Ping | 28 ms |
-    | Download | 425 Mbps |
-
-    Your internet traffic is now fully encrypted and routed through the selected server.
+  <Step title="Open the prototype">
+    Visit `http://localhost:8000` in your browser.
   </Step>
-
-  <Step title="Browse securely">
-    With the VPN active, all traffic leaving your device is encrypted with AES-256. You can use any app, browser, or service as normal — Strong VPN Shield works silently in the background to keep your data private.
-  </Step>
-
-  <Step title="Disconnect when done">
-    When you no longer need VPN protection, tap the **Disconnect** button on the dashboard. The status returns to 🔴 **Disconnected** and your traffic resumes its standard route.
+  <Step title="Explore safely">
+    Try **Start demo**, choose an example location, change preferences, and run the
+    speed simulation. These actions affect only the interface and browser storage.
   </Step>
 </Steps>
 
-<Note>
-  Enable **Auto Connect** in Settings so Strong VPN Shield automatically secures your connection whenever you go online — no manual tapping required.
-</Note>
-
-<Tip>
-  After connecting, run the built-in **Speed Test** to verify your connection performance. A healthy result shows approximately 425 Mbps download, 210 Mbps upload, and 28 ms ping — so you know your protection isn't slowing you down.
-</Tip>
-
-<CardGroup cols={2}>
-  <Card title="Server Locations" icon="globe" href="/features/server-locations">
-    Explore all 8 countries and learn how to pick the best server for speed and privacy.
-  </Card>
-  <Card title="Auto Connect" icon="bolt" href="/settings/auto-connect">
-    Set up Auto Connect so you're always protected the moment you come online.
-  </Card>
-</CardGroup>
+<Warning>
+  A green demo status does not mean your connection is protected. Use trusted,
+  production security software when you need a real VPN.
+</Warning>

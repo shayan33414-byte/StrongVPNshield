@@ -1,83 +1,35 @@
 ---
-title: "Strong VPN Shield Privacy Policy and Data Practices"
-sidebarTitle: "Privacy Policy"
-description: "Learn how Strong VPN Shield handles your data, what our no-logs policy means in practice, and how we protect your privacy while operating the service."
+title: "Prototype data notice"
+sidebarTitle: "Data notice"
+description: "Understand what the static Strong VPN Shield prototype stores and what its host may process."
 ---
 
-Your privacy is the reason Strong VPN Shield exists. This page explains in plain language what data we collect, why we collect it, how we use it, and — just as importantly — what we do not collect and never will. We believe you have the right to understand exactly how the service you trust with your internet traffic handles your information.
+## Application data
+
+The prototype has no application server, account system, analytics integration,
+or telemetry code. It does not process VPN traffic because it does not implement
+a VPN.
+
+## Browser storage
+
+The demo stores these interface preferences in browser `localStorage`:
+
+- Selected example location
+- Auto-start demo choice
+- Kill switch concept choice
+- Theme choice
+- Demo notification choice
+
+You can remove this data by clearing site data in your browser.
+
+## Hosting data
+
+GitHub Pages, Mintlify, or another hosting provider may process standard request
+information such as IP addresses and user-agent strings. Review the policy of the
+provider serving the copy you visit.
 
 <Note>
-  This page is a plain-language summary of our data practices, provided for clarity and ease of understanding. It is not a legally binding document. For the complete, official privacy policy, please visit the **Privacy Policy page on the Strong VPN Shield website**. In the event of any conflict between this summary and the official policy, the official policy governs.
+  This page describes the current open-source prototype. A future product that
+  adds accounts, analytics, servers, or network functionality would need a new,
+  complete privacy policy before release.
 </Note>
-
-## Our No-Logs Approach
-
-Strong VPN Shield does not log your browsing activity, DNS queries, the content of your communications, the websites or services you access, or your originating IP address while connected. When you are using the VPN, what you do online is your business — we do not record it.
-
-## What Data We Do Collect
-
-We collect the minimum information required to operate a reliable VPN service. This falls into two categories:
-
-<AccordionGroup>
-
-  <Accordion title="Connection metadata for diagnostics">
-    To keep the service running reliably and to diagnose technical issues, we collect a small amount of connection metadata:
-
-    - **Connection timestamps** — when a session started and ended (not the duration of specific browsing activity)
-    - **Server selection** — which server location you connected to, used to balance load and investigate regional issues
-    - **App version and platform** — to reproduce and fix bugs reported by users
-    - **Aggregate bandwidth statistics** — total bytes transferred per session, used for capacity planning (not tied to specific URLs or content)
-
-    This metadata is retained only as long as needed for operational purposes and is not shared with third parties for advertising or analytics.
-  </Accordion>
-
-  <Accordion title="Information you provide directly">
-    If you contact our support team, we may collect information you provide in that communication — such as a description of a problem and your device type — in order to respond to your request. This information is used only to assist you and is not linked to your VPN activity.
-  </Accordion>
-
-</AccordionGroup>
-
-## What We Do Not Collect
-
-To be explicit, Strong VPN Shield does **not** collect or store:
-
-- The websites, domains, or IP addresses you visit while connected
-- DNS queries you make while connected
-- The content or payload of any traffic passing through our servers
-- Your real IP address in association with your browsing activity
-- Timestamps or records of individual pages or resources you access
-
-## How We Use the Data We Collect
-
-The data listed above is used exclusively to:
-
-1. **Operate and improve the service** — diagnosing connection failures, balancing server load, and planning capacity for new server locations.
-2. **Provide customer support** — if you contact us with a technical issue, connection metadata can help our team identify what went wrong.
-3. **Comply with legal obligations** — where required by applicable law, we may be required to respond to valid legal process. Because we do not log activity data, any such response would be limited to the minimal metadata described above.
-
-We do not sell, rent, or share your personal data with third parties for marketing, advertising, or profiling purposes.
-
-## Data Security
-
-All data in transit between your device and our servers is protected with **AES-256 encryption**. We limit internal access to personal data on a need-to-know basis and conduct regular security reviews.
-
-## Your Rights
-
-Depending on your jurisdiction, you may have rights regarding your personal data — including the right to access, correct, or request deletion of information we hold about you. To exercise any of these rights, contact our privacy team using the details on the official Strong VPN Shield website.
-
-## Contacting Us for Privacy Questions
-
-If you have questions about this privacy summary, want to exercise your data rights, or have concerns about how your information is handled, please contact our support and privacy team:
-
-<CardGroup cols={2}>
-  <Card title="Support Center" icon="headset">
-    Open a ticket through the **Help** section inside the Strong VPN Shield app or visit our support portal on the company website for guided assistance.
-  </Card>
-  <Card title="Privacy Inquiries" icon="shield-halved">
-    For privacy-specific questions, refer to the contact details listed on the official Privacy Policy page of the Strong VPN Shield website.
-  </Card>
-</CardGroup>
-
-<Warning>
-  A VPN is a powerful tool, but it should not be your only privacy safeguard. Strong VPN Shield encrypts your traffic and masks your IP address, but it does not protect you from malware, phishing attacks, insecure passwords, or data breaches at services you use. Complement your VPN with strong, unique passwords, two-factor authentication, and up-to-date device security software for well-rounded protection.
-</Warning>

@@ -1,57 +1,21 @@
 ---
-title: "Kill Switch (Demo): Block Traffic on VPN Disconnect"
-sidebarTitle: "Kill Switch"
-description: "Strong VPN Shield's Kill Switch (Demo) cuts all internet access if your VPN drops, keeping your real IP and data private at all times."
+title: "Kill switch concept status"
+sidebarTitle: "Kill switch"
+description: "The kill switch control is a visual concept and cannot block network traffic."
 ---
 
-A VPN connection can occasionally drop due to network changes, a weak signal, or a brief server interruption. The Kill Switch is your safety net — the moment Strong VPN Shield detects a dropped connection, it immediately cuts off all internet access so that none of your unencrypted traffic can leak out.
+The **Kill switch concept** preference is a browser-only toggle. It demonstrates
+where a future setting might appear, but it does not monitor or block traffic.
 
-<Note>
-  In the current version of Strong VPN Shield, this feature is labeled **Kill Switch (Demo)** in the app settings. It demonstrates how a kill switch works and can be toggled on and off from the Settings screen.
-</Note>
+## Current behavior
 
-## What the Kill Switch Does
+- Saves the toggle state in browser storage
+- Does not inspect the demo connection state
+- Does not change firewall or operating-system settings
+- Does not prevent traffic when the demo stops
 
-When the Kill Switch is enabled, Strong VPN Shield monitors your VPN tunnel in real time. If the tunnel goes down for any reason, the app instantly blocks all network traffic on your device until the VPN reconnects. This ensures:
+## Production considerations
 
-- **Your real IP address is never exposed** to websites, trackers, or third parties.
-- **No unencrypted data leaves your device** during a connection interruption.
-- **Your browsing session stays private**, even if the VPN drops mid-session.
-
-Without the Kill Switch, your device would automatically fall back to your regular internet connection during a VPN dropout — potentially exposing your identity and activity without any warning.
-
-## Why This Matters
-
-Even a momentary lapse in VPN coverage can reveal your true IP address or send sensitive data over an unencrypted connection. This is especially risky when you're working with confidential information, using unsecured public Wi-Fi, or simply want to ensure that your privacy is never compromised, no matter what.
-
-## How to Enable the Kill Switch
-
-<Steps>
-  <Step title="Open Settings">
-    From the main screen, tap the **Settings** icon to open the app settings.
-  </Step>
-  <Step title="Toggle Kill Switch On">
-    Find the **Kill Switch (Demo)** option and tap the checkbox to enable it. When checked, the Kill Switch is active.
-  </Step>
-</Steps>
-
-<Warning>
-  When the Kill Switch is enabled, your internet connection will be completely blocked if the VPN disconnects unexpectedly. To restore internet access, reconnect to a VPN server in Strong VPN Shield. This is by design — it prevents any unprotected traffic from leaving your device.
-</Warning>
-
-## Best Use Cases
-
-<CardGroup cols={2}>
-  <Card title="Sensitive Browsing" icon="shield-halved" href="/features/encryption">
-    Protects passwords, financial activity, and personal data when accessing accounts on any network.
-  </Card>
-  <Card title="Working from Home" icon="house-laptop" href="/settings/auto-connect">
-    Keeps company data secure on home networks where VPN stability may vary.
-  </Card>
-  <Card title="Public Hotspots" icon="wifi" href="/features/server-locations">
-    Essential when using open Wi-Fi at cafés, airports, or hotels where traffic interception is easiest.
-  </Card>
-  <Card title="Always-Private Browsing" icon="eye-slash" href="/help/faq">
-    Ideal if you never want your real IP exposed, regardless of network conditions.
-  </Card>
-</CardGroup>
+A real kill switch needs platform-specific networking controls, safe recovery
+behavior, leak testing, and clear failure handling. It must be tested separately
+for each supported operating system.
